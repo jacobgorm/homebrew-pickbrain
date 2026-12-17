@@ -1,7 +1,7 @@
 class Pickbrain < Formula
   desc "Semantic search over your own Pi, Claude Code, Codex, and Slack sessions"
   homepage "https://github.com/dropbox/witchcraft"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   # Prebuilt, self-contained macOS binaries (Metal kernels and the ModernBERT
@@ -13,11 +13,11 @@ class Pickbrain < Formula
   on_macos do
     on_arm do
       url "https://github.com/dropbox/witchcraft/releases/download/v#{version}/pickbrain-#{version}-macos-arm64.tar.gz"
-      sha256 "bf99bf6d1b59274480763b01747e205fa2e1a8e832ced3142dce28b5e0cf5644"
+      sha256 "178376a8f29f1081461e10e0d34959e0721138d981fd63e33b03853d9b772c7b"
     end
     on_intel do
       url "https://github.com/dropbox/witchcraft/releases/download/v#{version}/pickbrain-#{version}-macos-x86_64.tar.gz"
-      sha256 "71a5ba33e63686430eb74181d459ec4591e6cea4e49d93d8b196b342cf59f2dc"
+      sha256 "fe128bb6eb5f71231a5f1bcb4a777adbceae0fc99ea289e72b5d128c0e35c624"
     end
   end
 
